@@ -42,9 +42,9 @@ php -S localhost:8004
 http://localhost:8004
 # Output of each question
 ## Question 1
-Student Academic Record
-Student ID: 22456343
-Student Name: Anthony Sean
+Student Academic Record  
+Student ID: 22456343  
+Student Name: Anthony Sean  
 
 Adding Scores
 DCIT 201: bool(true)

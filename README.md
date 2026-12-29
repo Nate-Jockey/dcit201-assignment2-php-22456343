@@ -131,3 +131,24 @@ Markdown Export
 Total Records: 3  
 Generated on 2026-12-29
 File Extension: .md
+# In my README
+## Question 1
+private restricts access to a property within its class, while readonly prevents a property from being changed after it is assigned.
+
+$studentId is public and readonly so it can be viewed but not changed. $scores is private to protect the student's scores from direct access or modification outside the class.
+## Question 2
+SmartPhone can access $this->name because the name property is protected, allowing child classes to use it. It cannot access $this->sku because sku is private and can only be accessed directly inside the Product class.
+
+Error when overriding getSku() in FoodItem:  
+Fatal error: Cannot override final method Product::getSku()
+
+This error occurs because getSku() is declared final in the Product class. Final methods cannot be overridden by child classes.
+## Question 3
+The checkout() function gives different results because each payment class implements the PaymentMethod interface differently. Each class has its own getName() and getFee() methods.
+
+To add a gift voucher, I would create a new GiftVoucher class that implements PaymentMethod and defines its own methods. I would not need to change the existing checkout() function.
+## Question 4
+The export() method is final to prevent child classes from changing the main exporting process, while formatHeader() and formatRow() are abstract because each exporter must provide its own formatting.
+- Interface: Defines the methods every exporter must implement.
+- Abstract class: Provides the common exporting process.
+- Trait: Provides reusable timestamp functionality through the stamp() method.

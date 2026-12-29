@@ -154,4 +154,9 @@ The export() method is final to prevent child classes from changing the main exp
 - Trait: Provides reusable timestamp functionality through the stamp() method.
 
 
+
+
+
+
+
 I used an AI tool to help me understand the assignment requirements, generate and explain some PHP code, and troubleshoot errors. I reviewed the code, made the necessary changes and tested the programs to ensure they worked correctly.
